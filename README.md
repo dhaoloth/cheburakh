@@ -1,9 +1,7 @@
-# Чебурах
+# Cheburakh
 
-Публичный канал распространения подписанных Android APK приложения «Чебурах».
+This repository distributes the signed Cheburakh Android app. Download `cheburakh.apk` from the [latest stable release](https://github.com/dhaoloth/cheburakh/releases/latest).
 
-В этом репозитории размещаются **только выпуски приложения** (GitHub Releases): подписанные APK, файлы SHA-256 и краткие примечания к выпуску. Исходный код, подписки, настройки пользователей, диагностические архивы, ключи и токены здесь не публикуются.
+An existing installation can be updated from Settings using **Проверить обновления**, or by installing the downloaded APK without first uninstalling the app. Android verifies the app's signature when installing an update. The in-app updater uses stable releases only.
 
-**Статус:** канал создан; автоматическая публикация и обновление приложения ещё не подключены. Отсутствие релизов сейчас нормально.
-
-Для обновления установленной версии используются только стабильные выпуски (не draft и не prerelease). При установке Android проверяет подпись APK; обновления должны быть подписаны тем же ключом, что и установленная версия.
+Source code, subscriptions, user settings, diagnostic archives and signing credentials are not published in this distribution repository.
